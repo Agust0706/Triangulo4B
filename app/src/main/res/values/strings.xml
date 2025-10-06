@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Calculadora de Figuras 4B</string>
+
+    <!-- títulos -->
+    <string name="titulo_triangulo">Triángulo</string>
+    <string name="titulo_rectangulo">Rectángulo</string>
+    <string name="titulo_circulo">Círculo</string>
+    <string name="titulo_trapecio">Trapecio</string>
+
+    <!-- botones / acciones -->
+    <string name="area">Área</string>
+    <string name="perimetro">Perímetro</string>
+    <string name="tipo">Tipo</string>
+    <string name="calcular">Calcular</string>
+
+    <!-- hints / labels -->
+    <string name="lado1">Lado 1</string>
+    <string name="lado2">Lado 2</string>
+    <string name="lado3">Lado 3</string>
+    <string name="base">Base</string>
+    <string name="altura">Altura</string>
+    <string name="radio">Radio</string>
+    <string name="base_mayor">Base mayor</string>
+    <string name="base_menor">Base menor</string>
+    <string name="lado">Lado</string>
+    <string name="lado1_trap">Lado 1</string>
+    <string name="lado2_trap">Lado 2</string>
+
+    <!-- resultados y errores -->
+    <string name="resultado">Resultado:</string>
+    <string name="error_ingresar_valores">Ingrese todos los valores.</string>
+    <string name="error_datos_invalidos">Datos inválidos. Verifica los valores.</string>
+</resources>
